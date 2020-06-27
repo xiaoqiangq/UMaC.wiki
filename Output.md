@@ -6,20 +6,18 @@
 
  **2.1 Files output by uMaC.R is similar to ichorCNA's Files output**
 
-* \<sampleID\>.seg
-   * Segments called by the Viterbi algorithm. Format is compatible with IGV.
-* \<sampleID\>.seg.txt
-   * Same as \<sampleID\>.seg but also includes subclonal status of segments (0=clonal, 1=subclonal). Format not compatible with IGV.
-* \<sampleID\>.cna.seg
-   * Estimated copy number, log ratio, and subclone status for each bin/window.
-* \<sampleID\>.params.txt
-   * Final converged parameters for optimal solution. Also contains table of converged parameters for all solutions.
-* \<sampleID\>.correctedDepth.txt
-   * Log2 ratio of each bin/window after correction for GC and mappability biases.
-* \<sampleID\>.RData
-   * Saved R image after ichorCNA has finished. Results for all solutions will be included.
 * \<sampleID\>/
    * Directory of plots
+* \<sampleID\>/\<sampleID\>.seg
+   * Segments called by the Viterbi algorithm. Format is compatible with IGV.
+* \<sampleID\>/\<sampleID\>.seg.txt
+   * Same as \<sampleID\>.seg but also includes subclonal status of segments (0=clonal, 1=subclonal). Format not compatible with IGV.
+* \<sampleID\>/\<sampleID\>.cna.seg
+   * Estimated copy number, log ratio, and subclone status for each bin/window.
+* \<sampleID\>/\<sampleID\>.params.txt
+   * Final converged parameters for optimal solution. Also contains table of converged parameters for all solutions.
+* \<sampleID\>/\<sampleID\>.correctedDepth.txt
+   * Log2 ratio of each bin/window after correction for GC and mappability biases.
 * \<sampleID\>/\<sampleID\>_CNA_chr#.pdf
    * Copy number plot for each individual chromosome.
 * \<sampleID\>/\<sampleID\>_bias.pdf
@@ -32,7 +30,8 @@
    * Genome wide plot of data annotated for estimated copy number, tumor fraction, and ploidy for the optimal solution.
 * \<sampleID\>/\<sampleID\>_tpdf.pdf
    * Plot of students-t distributions for each copy number state using converged parameters from the optimal solution.
-
+* \<sampleID\>/\<sampleID\>.reads.pdf
+   * Plot of ctDNA and cfDNA predicted by uMaC.
 
  **2.2 Interpreting genome wide plots**
 
