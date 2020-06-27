@@ -7,12 +7,12 @@
    Because the CNA component modify the ichorCNA script, running uMaC is similar to running ichorCNA.
    Here is an example of how to run the R script from the command line:
 
-    Rscript R/MethyCNA.R --id HCS-1070  --BED HCS-1070.bed  --outDir normalization
+    Rscript R/uMaC.R --id HCS-1070  --BED HCS-1070.bed  --outDir normalization
 
     
 And Invoking the --help flag will print out the list of options to use. Here, we will briefly describe some of the key arguments to consider.
 
-    Usage: UMaC/R/uMaC.R [options]
+    Usage: R/uMaC.R [options]
     Options:
 	--BED=BED
 		Path to tumor BED file. Required.
