@@ -11,6 +11,8 @@
        -Tumor,--tumorMethyRate <FILE>   tumor CpG sites' methylation rate, default ./resource/Tumor
        -Window,--window <File>          bins across the whole genome, default ./resource/format.en
 
+It costs 3-5 hours, when the bam file is 50G.
+
 **2. CNA component**
 
    Because the CNA component modifies the ichorCNA script, running uMaC is similar to running ichorCNA.
