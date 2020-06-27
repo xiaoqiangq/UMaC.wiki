@@ -81,7 +81,7 @@ And Invoking the --help flag will print out the list of options to use. Here, we
 		NCBI or UCSC chromosome naming convention; use UCSC if desired output is to have "chr" string. [Default: NCBI]
 
 	--libdir=LIBDIR
-		Script library path. Usually exclude this argument unless custom modifications have been made to the ichorCNA R package code and the user would like to source those R files. Default: [NULL]
+		Script library path. Usually exclude this argument unless custom modifications have been made to the uMaC R package code and the user would like to source those R files. Default: [NULL]
 
 	-h, --help
 		Show this help message and exit
