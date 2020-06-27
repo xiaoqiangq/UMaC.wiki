@@ -4,7 +4,9 @@
 
 **2. CNA component**
 
- **2.1 Files output by uMaC.R is similar to ichorCNA's Files output**
+Files output by uMaC.R is similar to ichorCNA's Files output
+
+ **2.1 Files output**
 
 * \<sampleID\>/
    * Directory of plots
@@ -33,7 +35,16 @@
 * \<sampleID\>/\<sampleID\>.reads.pdf
    * Plot of ctDNA and cfDNA predicted by uMaC.
 
- **2.2 Interpreting genome wide plots**
+ **2.2 Important Parameter Definitions in \<sampleID\>_params.txt**
+
+Tumor Fraction
+* Estimated fraction of tumor-derived DNA. Equivalent to purity in bulk tumor analysis.
+
+GC-Map correction MAD
+* Measure of the noise in the data following GC-content bias correction. Computed as the median absolute deviation of differences between adjacent bins.
+
+
+ **2.3 Interpreting genome wide plots**
 
 Genome wide plots represent the log2 ratio copy number for each bin (with different length) in the genome. These data points have already been corrected for bias. The color of each data point corresponds to the estimated integer copy number. The color mapping is:
 
