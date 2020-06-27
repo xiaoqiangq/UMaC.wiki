@@ -6,5 +6,5 @@
 
 **2. CNA component**
     
-    #Install the ichorCNA R package
+    #Install the ichorCNA v0.2.0 R package
         https://github.com/broadinstitute/ichorCNA/wiki/Installation
