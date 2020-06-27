@@ -2,6 +2,15 @@
 
     java -Xmx4g -jar uMaC-1.0.jar extract -I HCS-1070.dedupped.bam -O HCS-1070.bed 
 
+    usage: java -jar *.jar extract [OPTIONS]
+       -Cutoff,--cutoff <int>           cut off the number of reads' CpG sites, default 2
+       -I,--input <FILE>                input a bam file (required)
+       -O,--output <FILE>               output a bed file (required)
+       -Ref,--refMethyRate <FILE>       ref CpG sites' methylation rate, default ./resource/Normal
+       -TFx,--tumorRate <double>        initial tumor fraction, default 0.05
+       -Tumor,--tumorMethyRate <FILE>   tumor CpG sites' methylation rate, default ./resource/Tumor
+       -Window,--window <File>          bins across the whole genome, default ./resource/format.en
+
 **2. CNA component**
 
    Because the CNA component modifies the ichorCNA script, running uMaC is similar to running ichorCNA.
