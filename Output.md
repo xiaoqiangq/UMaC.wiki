@@ -38,7 +38,7 @@ Files output by uMaC.R is similar to ichorCNA's Files output
  **2.2 Important Parameter Definitions in \<sampleID\>_params.txt**
 
 Tumor Fraction
-* Estimated fraction of tumor-derived DNA. Equivalent to purity in bulk tumor analysis.
+* Estimated fraction of enriched ctDNA. Equivalent to purity in bulk tumor analysis.
 
 GC-Map correction MAD
 * Measure of the noise in the data following GC-content bias correction. Computed as the median absolute deviation of differences between adjacent bins.
