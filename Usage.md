@@ -9,9 +9,10 @@
 
     Rscript R/MethyCNA.R --id HCS-1070  --BED HCS-1070.bed  --outDir normalization
 
-    And Invoking the --help flag will print out the list of options to use. Here, we will briefly describe some of the key arguments to consider.
+    
+And Invoking the --help flag will print out the list of options to use. Here, we will briefly describe some of the key arguments to consider.
 
-    Usage: UMaC/R/MethyCNA.R [options]
+    Usage: UMaC/R/uMaC.R [options]
     Options:
 	--BED=BED
 		Path to tumor BED file. Required.
