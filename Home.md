@@ -14,3 +14,7 @@ The Bayes and HMM model are described in: A computational framework to unify ort
     Rscript R/uMaC.R --id HCS-1070  --BED HCS-1070.bed  --outDir normalization
 
 
+## Publication
+The Bayes model and HMM model are described in: A computational framework to unify orthogonal information in DNA methylation and copy number aberrations in cell-free DNA for cancer detection.
+
+
