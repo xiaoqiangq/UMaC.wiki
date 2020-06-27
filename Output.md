@@ -1,11 +1,10 @@
-
 **1. Methylation component**
 
     java -Xmx4g -jar uMaC-1.0.jar extract -I HCS-1070.dedupped.bam -O HCS-1070.bed 
 
 **2. CNA component**
 
-    Files output by uMaC.R is similar to ichorCNA's output
+ **2.1 Files output by uMaC.R is similar to ichorCNA's Files output**
 
 * \<sampleID\>.seg
    * Segments called by the Viterbi algorithm. Format is compatible with IGV.
@@ -33,3 +32,15 @@
    * Genome wide plot of data annotated for estimated copy number, tumor fraction, and ploidy for the optimal solution.
 * \<sampleID\>/\<sampleID\>_tpdf.pdf
    * Plot of students-t distributions for each copy number state using converged parameters from the optimal solution.
+
+
+ **2.2 Interpreting genome wide plots**
+
+Genome wide plots represent the log2 ratio copy number for each bin (with different length) in the genome. These data points have already been corrected for bias. The color of each data point corresponds to the estimated integer copy number. The color mapping is:
+
+* 1 copy = dark green
+* 2 copies = blue
+* 3 copies = brown
+* 4 copies = red
+
+To get more details for a particular segment, look in the \<sampleID\>.seg or \<sampleID\>.seg.txt file. For specific values for each data point, look in the \<sampleID\>.cna.seg file.
