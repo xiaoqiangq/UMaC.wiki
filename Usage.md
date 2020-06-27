@@ -4,7 +4,7 @@
 
 **2. CNA component**
 
-   Because the component modify the ichorCNA, running uMaC is similar to running ichorCNA.
+   Because the CNA component modify the ichorCNA script, running uMaC is similar to running ichorCNA.
    Here is an example of how to run the R script from the command line:
 
     Rscript R/MethyCNA.R --id HCS-1070  --BED HCS-1070.bed  --outDir normalization
