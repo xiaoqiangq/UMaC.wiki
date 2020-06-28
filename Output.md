@@ -15,7 +15,7 @@
 
 **2. CNA component**
 
-Files output by uMaC.R is similar to ichorCNA's Files output
+Files output by uMaC.R are similar to ichorCNA's Files output
 
  **2.1 Files output**
 
