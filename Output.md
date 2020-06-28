@@ -10,7 +10,7 @@
   * cfDNA predicted from Normal persons' cfDNA
   * ctDNA Predicted from a tumor patient
   * cfDNA_Predicted from a tumor patient
-  * TFx(ctDNA/(ctDNA+cfDNA)) from a tumor patient
+  * TFx (ctDNA/(ctDNA+cfDNA)) of each bin from a tumor patient
 
 
 **2. CNA component**
