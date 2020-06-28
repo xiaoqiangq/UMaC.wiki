@@ -6,9 +6,9 @@
 
        -Cutoff,--cutoff <int>           cut off the number of reads' CpG sites, default 2
 
-       -I,--input <FILE>                input a bam file (required)
+       -I,--input <FILE>                input a bam file (**Required**)
 
-       -O,--output <FILE>               output a bed file (required)
+       -O,--output <FILE>               output a bed file (**Required**)
 
        -Ref,--refMethyRate <FILE>       ref CpG sites' methylation rate, default ./resource/Normal
 
@@ -34,7 +34,7 @@ And Invoking the --help flag will print out the list of options to use. Here, we
     Usage: R/uMaC.R [options]
     Options:
 	--BED=BED
-		Path to tumor BED file. Required.
+		Path to tumor BED file. **Required**.
 
 	--id=ID
 		Patient ID. Default: [test]
