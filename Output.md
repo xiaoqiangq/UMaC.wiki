@@ -3,9 +3,9 @@
     java -Xmx4g -jar uMaC-1.0.jar extract -I HCS-1070.dedupped.bam -O HCS-1070.bed 
 
 * Column names in HCS-1070.bed 
-  * chrom
-  * start
-  * end
+  * Chrom
+  * Start
+  * End
   * ctDNA predicted from Normal persons' cfDNA
   * cfDNA predicted from Normal persons' cfDNA
   * ctDNA Predicted from a tumor patient
