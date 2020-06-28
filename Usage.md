@@ -4,11 +4,11 @@
 
     usage: java -jar *.jar extract [OPTIONS]
 
-       -Cutoff,--cutoff <int>           cut off the number of reads' CpG sites, default 2
-
        -I,--input <FILE>                input a bam file (**Required**)
 
        -O,--output <FILE>               output a bed file (**Required**)
+
+       -Cutoff,--cutoff <int>           cut off the number of reads' CpG sites, default 2
 
        -Ref,--refMethyRate <FILE>       ref CpG sites' methylation rate, default ./resource/Normal
 
