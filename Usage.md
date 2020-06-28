@@ -3,6 +3,7 @@
     java -Xmx4g -jar uMaC-1.0.jar extract -I HCS-1070.dedupped.bam -O HCS-1070.bed 
 
     usage: java -jar *.jar extract [OPTIONS]
+
        -Cutoff,--cutoff <int>           cut off the number of reads' CpG sites, default 2
 
        -I,--input <FILE>                input a bam file (required)
