@@ -2,6 +2,17 @@
 
     java -Xmx4g -jar uMaC-1.0.jar extract -I HCS-1070.dedupped.bam -O HCS-1070.bed 
 
+* Column names in HCS-1070.bed 
+  * chrom
+  * start
+  * end
+  * ctDNA predicted from Normal persons' cfDNA
+  * cfDNA predicted from Normal persons' cfDNA
+  * ctDNA Predicted from a tumor patient
+  * cfDNA_Predicted from a tumor patient
+  * TFx(ctDNA/(ctDNA+cfDNA)) from a tumor patient
+
+
 **2. CNA component**
 
 Files output by uMaC.R is similar to ichorCNA's Files output
