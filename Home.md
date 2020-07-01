@@ -11,9 +11,9 @@ bam file is genereted by Bismark.
 
 **2. CNA component**
 
-    Rscript R/uMaC.R --id HCS-1070  --BED HCS-1070.bed  --outDir normalization
-
 #Install the ichorCNA v0.2.0 R package
+
+    Rscript R/uMaC.R --id HCS-1070  --BED HCS-1070.bed  --outDir normalization
 
 ## Publication
 The Bayes model and HMM model are described in: A computational framework to unify orthogonal information in DNA methylation and copy number aberrations in cell-free DNA for cancer detection. (2020)
