@@ -19,7 +19,7 @@
        -Window,--window <File>          bins across the whole genome, default ./resource/format.en
 
 
-bam file is genereted by Bismark. And It costs 3-5 hours, when the bam file is 50G.
+bam file is genereted by Bismark mapping the reference genome hg19. And It costs 3-5 hours, when the bam file is 50G.
 
 **2. CNA component**
 
