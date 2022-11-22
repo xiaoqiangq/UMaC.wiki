@@ -16,7 +16,7 @@ bam file is genereted by Bismark mapping the reference genome hg19.
     Rscript R/uMaC.R --id HCS-1070  --BED HCS-1070.bed  --outDir normalization
 
 ## Publication
-The Bayes model and HMM model are described in: A computational framework to unify orthogonal information in DNA methylation and copy number aberrations in cell-free DNA for cancer detection. (2020)
+The Bayes model and HMM model are described in: Wei, Q. et al. A computational framework to unify orthogonal information in DNA methylation and copy number aberrations in cell-free DNA for early cancer detection. Brief Bioinform 23, doi:10.1093/bib/bbac200 (2022).
 
 ## The schematic workflow of the uMaC framework
 
